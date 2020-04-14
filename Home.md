@@ -1,6 +1,3 @@
-
-https://www.programcreek.com/python/example/3163/wx.FileDialog
-
 # GoSync
 GoSync is an open source Google Drive client for Linux written in python.
 
