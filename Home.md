@@ -1,15 +1,16 @@
 # GoSync
 GoSync is an open source Google Drive client for Linux written in python.
 
-It synchronizes all your files between your local drive and your Google Drive except for Google Documents
-Changes to your local drive are immediately uploaded to your Google Drive.
+It synchronizes all your files between your local drive and your Google Drive except for Google Documents.
+ Changes to your local drive are immediately uploaded to your Google Drive.
 
-GoSync checks every 10 minutes for any changes to your Google Drive in order to update your local drive.
+GoSync checks every 10 minutes for any changes to your Google Drive to update your local drive.
 
-## Installation
-To install GoSync, follow below steps:
-1. New installation from sources
-1. Upgrade a previous version of GoSync
+## Installation or Upgrade GoSync
+To install GoSync, follow below steps.
+
+*If you upgrade, go directly to the last section "Install or Upgrade GoSync from the sources".*
+
 ### New Installation
 1. Install the prerequisites (ubuntu 18.04)
    Open a console then:
@@ -25,13 +26,15 @@ To install GoSync, follow below steps:
      ```bash
      sudo apt-get install python-pip
      ```
+
 1. Enable the Google Drive API
    * Goto to the Google Drive API (https://developers.google.com/drive/api/v3/quickstart/python)
    * In the section “*Step 1: Turn on the Drive API*” : Click on the button “**Enable the Drive API**”.
    * In the window “*Configure you OAuth client*” : keep selection “__Desktop app__” then click on “**Create**”
    * In the window “*You're all set!*” : click on “**Download Client Configuration**”
    * Save the file “__Credentials.json__” to a location of your choise.
-1. Install GoSync from the sources
+
+1. Install or Upgrade GoSync from the sources
    * Go to (https://github.com/hschauhan/gosync)
    * Download the zip file
    * Extract to the directory of your choice (ex : Donwload) : You should have a new directory called “gosync”.
@@ -43,7 +46,7 @@ To install GoSync, follow below steps:
      ```
    * Install GoSync
      ```bash
-     sudo pip install –upgrade .
+     sudo pip install –-upgrade .
      ```
    * (Optional) you can remove the directory you just downloaded
      ```bash
@@ -54,8 +57,3 @@ To install GoSync, follow below steps:
      ```bash
      GoSync
      ```
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
