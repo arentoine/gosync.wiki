@@ -27,7 +27,7 @@ To install GoSync, follow below steps.
      sudo apt-get install python-pip
      ```
 
-1. Enable the Google Drive API
+1. Retrieve the file "Crendentials.json" (Enable Google Drive API)
    * Goto to the Google Drive API (https://developers.google.com/drive/api/v3/quickstart/python)
    * In the section “*Step 1: Turn on the Drive API*” : Click on the button “**Enable the Drive API**”.
    * In the window “*Configure you OAuth client*” : keep selection “__Desktop app__” then click on “**Create**”
