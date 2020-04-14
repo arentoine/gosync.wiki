@@ -6,6 +6,54 @@ Changes to your local drive are immediately uploaded to your Google Drive.
 
 GoSync checks every 10 minutes for any changes to your Google Drive in order to update your local drive.
 
+## Installation
+To install GoSync, follow below steps:
+1. New installation from sources
+1. Upgrade a previous version of GoSync
+### New Installation
+1. Install the prerequisites (ubuntu 18.04)
+   Open a console then:
+   * Install Python :
+     ```bash
+     sudo apt-get install python
+     ```
+   * Install wxPython :
+     ```bash
+     sudo apt-get install python-wxgtk3.0
+     ```
+   * Install Package Installer for Python (pip) :
+     ```bash
+     sudo apt-get install python-pip
+     ```
+1. Enable the Google Drive API
+   * Goto to the Google Drive API (https://developers.google.com/drive/api/v3/quickstart/python)
+   * In the section “*Step 1: Turn on the Drive API*” : Click on the button “**Enable the Drive API**”.
+   * In the window “*Configure you OAuth client*” : keep selection “__Desktop app__” then click on “**Create**”
+   * In the window “*You're all set!*” : click on “**Download Client Configuration**”
+   * Save the file “__Credentials.json__” to a location of your choise.
+1. Install GoSync from the sources
+   * Go to (https://github.com/hschauhan/gosync)
+   * Download the zip file
+   * Extract to the directory of your choice (ex : Donwload) : You should have a new directory called “gosync”.
+
+     Open a console to type below commands (extract directory used is “Downloads”): 
+   * go to the “gosync” directory
+     ```bash
+     cd ~/Downloads/gosync
+     ```
+   * Install GoSync
+     ```bash
+     sudo pip install –upgrade .
+     ```
+   * (Optional) you can remove the directory you just downloaded
+     ```bash
+     rm -r ~/Downloads/gosync
+     ```
+
+   * Start GoSync, from the console, simply type:  
+     ```bash
+     GoSync
+     ```
 
 | First Header  | Second Header |
 | ------------- | ------------- |
