@@ -46,7 +46,7 @@ To install GoSync, follow below steps.
      ```
    * Install GoSync
      ```bash
-     sudo pip install –-upgrade .
+     sudo pip install --upgrade .
      ```
    * (Optional) you can remove the directory you just downloaded
      ```bash
