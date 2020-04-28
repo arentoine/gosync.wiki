@@ -50,7 +50,7 @@ To install GoSync, follow below steps.
      ```
    * (Optional) you can remove the directory you just downloaded
      ```bash
-     rm -r ~/Downloads/gosync
+     rm -r ~/Downloads/gosync-0.4
      ```
 
    * Start GoSync, from the console, simply type:  
