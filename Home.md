@@ -37,7 +37,7 @@ To install GoSync, follow below steps.
 1. Install or Upgrade GoSync from the sources
    * Go to (https://github.com/hschauhan/gosync)
    * Download the zip file
-   * Extract to the directory of your choice (ex : Donwload) : You should have a new directory called “gosync”.
+   * Extract to the directory of your choice (ex : Donwload) : You should have a new directory called “gosync-0.4”.
 
      Open a console to type below commands (extract directory used is “Downloads”): 
    * go to the “gosync-0.4” directory
