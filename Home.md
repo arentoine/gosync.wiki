@@ -40,9 +40,9 @@ To install GoSync, follow below steps.
    * Extract to the directory of your choice (ex : Donwload) : You should have a new directory called “gosync”.
 
      Open a console to type below commands (extract directory used is “Downloads”): 
-   * go to the “gosync” directory
+   * go to the “gosync-0.4” directory
      ```bash
-     cd ~/Downloads/gosync
+     cd ~/Downloads/gosync-0.4
      ```
    * Install GoSync
      ```bash
