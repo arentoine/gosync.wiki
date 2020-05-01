@@ -7,7 +7,7 @@ It synchronizes all your files between your local drive and your Google Drive ex
 GoSync checks every 10 minutes for any changes to your Google Drive to update your local drive.
 
 ## Installation or Upgrade GoSync 
-(Video : https://youtu.be/G6N2EVyMb3Y)
+(Video : https://youtu.be/8hcwhnHre7s)
 
 To install GoSync, follow below steps.
 
