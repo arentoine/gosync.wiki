@@ -12,7 +12,7 @@ GoSync checks every 10 minutes for any changes to your Google Drive to update yo
 
 ### YouTube Video - Howto Install GoSync
  
-This YouTube video will show the steps to have GoSync working on your computer : https://youtu.be/8hcwhnHre7s
+This YouTube video show all the steps to have GoSync working on Ubuntu 18.04 : https://youtu.be/8hcwhnHre7s
 
 ---
 
