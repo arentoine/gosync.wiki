@@ -8,9 +8,11 @@ GoSync checks every 10 minutes for any changes to your Google Drive to update yo
 
 ## Installation or Upgrade GoSync 
 
+---
+
 ### YouTube Video - Howto Install GoSync
  
-https://youtu.be/8hcwhnHre7s
+This YouTube video will show the steps to have GoSync working on your computer : https://youtu.be/8hcwhnHre7s
 
 ---
 
