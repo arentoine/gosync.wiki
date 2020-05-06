@@ -60,13 +60,6 @@ To install GoSync, follow below steps.
    * In the window “*You're all set!*” : click on “**Download Client Configuration**”
    * Save the file “__Credentials.json__” to a location of your choise.
 
-1. Retrieve the file "Crendentials.json" (Enable Google Drive API)
-   * Goto to the Google Drive API (https://developers.google.com/drive/api/v3/quickstart/python)
-   * In the section “*Step 1: Turn on the Drive API*” : Click on the button “**Enable the Drive API**”.
-   * In the window “*Configure you OAuth client*” : keep selection “__Desktop app__” then click on “**Create**”
-   * In the window “*You're all set!*” : click on “**Download Client Configuration**”
-   * Save the file “__Credentials.json__” to a location of your choise.
-
 1. Install or Upgrade GoSync from the sources
    * Go to (https://github.com/hschauhan/gosync)
    * Download the zip file
