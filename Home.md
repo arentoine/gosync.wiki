@@ -14,6 +14,8 @@ GoSync checks every 10 minutes for any changes to your Google Drive to update yo
  
 This YouTube video describes the steps to have GoSync working on Python 2.7 (Ubuntu 18.04) : https://youtu.be/8hcwhnHre7s
 
+For Ubuntu 20.04 on Python 3 : https://youtu.be/_FzLPgvzO1E
+
 ---
 
 To install GoSync, follow below steps.
